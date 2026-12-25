@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AZURÉA｜海と空が出逢う、美しき楽園。</title>
+  <meta name="description" content="朝焼けから星降る夜まで。ドバイの架空プライベートリゾートAZURÉAを、光と海、時間の移ろいとともに体験する没入型Webサイト。Aya Web Creatorによる自主制作作品。">
+  <link rel="canonical" href="https://aya-nyanko.github.io/azurea-resort-final/">
+  <meta property="og:url" content="https://aya-nyanko.github.io/azurea-resort-final/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AZURÉA｜海と空が出逢う、美しき楽園。">
+  <meta property="og:description" content="朝焼けから星降る夜まで。ドバイの架空プライベートリゾートAZURÉAを、光と海、時間の移ろいとともに体験する没入型Webサイト。Aya Web Creatorによる自主制作作品。">
+  <meta property="og:image" content="https://aya-nyanko.github.io/azurea-resort-final/img/architecture/day.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <script defer src="js/light.js"></script>
+  <script defer src="js/reveal.js"></script>
+  <meta name="theme-color" content="#102d3c">
+  <link rel="icon" href="./img/horizon.svg">
+  <link rel="stylesheet" href="./css/style.css">
+  <script defer src="./js/vendor/gsap.min.js"></script>
+  <script defer src="./js/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="./js/day-cycle.js"></script>
+  <script defer src="./js/flight.js"></script>
+  <script defer src="./js/scroll-experience.js"></script>
+  <script defer src="./js/main.js"></script>
+  <script defer src="./js/resort.js"></script>
+  <script defer src="./js/reservation.js"></script>
+  <meta http-equiv="Content-Security-Policy" content="form-action 'none'; connect-src 'self'; object-src 'none'; base-uri 'none'">
+</head>
+<body>
+  <script>
+    // Set the sticky journey height before Chrome calculates lazy image distances.
+    document.body.classList.add('measuring');
+    document.addEventListener('DOMContentLoaded',()=>document.body.classList.remove('measuring'),{once:true});
+  </script>
+  <a class="skip" href="#stay">客室選択へ</a>
+  <header>
+    <a href="#suite" class="brand" aria-label="AZURÉA home"><img src="./img/horizon.svg" width="54" height="37" alt=""><span>AZURÉA</span></a>
+    <div class="header-actions">
+      <nav id="links" aria-label="Resort">
+        <a href="#day">THE DAY</a>
+        <a href="#stay">SUITES</a>
+        <a href="#experiences">OPTIONS</a>
+      </nav>
+      <a class="plan" href="#reservation">PLAN</a>
+    </div>
+    <button type="button" class="menu" aria-label="Menu" aria-expanded="false" aria-controls="links"></button>
+  </header>
+  <main>
+  <div id="suite" class="journey">
+    <div class="stage">
+      <img class="poster" src="./img/suite-master-v3.webp" width="1670" height="941" fetchpriority="high" alt="Sunlit suite overlooking a private pool and the Dubai skyline">
+      <canvas aria-hidden="true"></canvas>
+      <div class="shade"></div>
+
+      <div class="intro">
+        <h1>AZURÉA</h1>
+        <p class="location">DUBAI PRIVATE OCEAN RESORT</p>
+        <p class="motto">海と空が出逢う、美しき楽園。</p>
+      </div>
+      <div class="chapter"><span>01</span><p>The Signature Suite</p></div>
+      <a class="explore" href="#terrace">Scroll to Explore</a>
+      <a class="return" href="#day" hidden>THE DAY</a>
+      <nav aria-label="Scenes">
+        <a href="#suite" aria-label="The Signature Suite" aria-current="step"></a>
+        <a href="#terrace" aria-label="Private Terrace"></a>
+        <a href="#ocean" aria-label="Beyond the Ocean"></a>
+        <a href="#architecture" aria-label="Architectural Beauty"></a>
+      </nav>
+    </div>
+    <div class="gallery">
+      <script>
+        // Keep lazy gallery images out of the initial viewport until the
+        // deferred scripts have chosen the immersive or static layout.
+        (() => {
+          const gallery = document.currentScript.parentElement;
+          gallery.hidden = true;
+          document.addEventListener('DOMContentLoaded', () => { gallery.hidden = false; }, { once: true });
+        })();
+      </script>
+      <figure id="terrace">
+        <img loading="lazy" src="./img/sequences/suite/frame-0120.webp" width="1280" height="720" alt="A private terrace and turquoise infinity pool above the bay">
+        <figcaption>Private Terrace</figcaption>
+      </figure>
+      <figure id="ocean">
+        <img loading="lazy" src="./img/sequences/ocean/frame-0001.webp" width="1280" height="720" alt="Aerial view of the coastline and the resort from the sea">
+        <figcaption>Beyond the Ocean</figcaption>
+      </figure>
+      <figure id="architecture">
+        <img loading="lazy" src="./img/architecture/day.webp" width="1672" height="941" alt="The curving balconies of AZURÉA along the beach">
+        <figcaption>Architectural Beauty</figcaption>
+      </figure>
+      <figure id="hotel-sunset"><img loading="lazy" src="img/architecture/sunset.webp" alt="夕暮れのホテル"></figure>
+      <figure id="hotel-night"><img loading="lazy" src="img/architecture/night.webp" alt="夜のホテル"></figure>
+    </div>
+    <section class="day" id="day" aria-label="A day at AZURÉA">
+      <script>
+        // Reserve native lazy loading for after the static or sticky layout is chosen.
+        const daySection=document.currentScript.parentElement;
+        daySection.hidden=true;
+        document.addEventListener('DOMContentLoaded',()=>{daySection.hidden=false},{once:true});
+      </script>
+      <h2><span class="day-title">光と海が紡ぐ、<br>特別な一日。</span><small>SEVEN MOMENTS IN PARADISE</small></h2>
+      <section aria-label="Morning">
+        <article id="morning" data-at="0">
+          <div><time>06:15</time><small>THE FIRST LIGHT</small><h3>光とともに、目覚める。</h3><p>淡い朝焼けが海を染め、柔らかな光が客室へと差し込む。特別な一日が、静かに始まります。</p></div>
+          <img loading="lazy" decoding="async" src="img/stay/01.webp" srcset="img/stay/01-sm.webp 720w, img/stay/01.webp 1122w" sizes="(max-width:930px) 90vw, 35vw" alt="朝日の射す海辺の寝室">
+        </article>
+        <article id="terrace-breakfast" data-at=".16">
+          <div><time>08:30</time><small>BREAKFAST ABOVE THE SEA</small><h3>海風と、とっておきの朝食。</h3><p>淹れたてのコーヒーと心地よい海風。どこまでも広がる青を眺めながら、ゆっくりと朝を楽しむ。</p></div>
+          <img loading="lazy" decoding="async" src="img/stay/02.webp" srcset="img/stay/02-sm.webp 720w, img/stay/02.webp 1122w" sizes="(max-width:930px) 90vw, 35vw" alt="プールを望むテラスの朝食">
+        </article>
+      </section>
+      <section aria-label="Daytime">
+        <article id="daytime" data-at=".34">
+          <div><time>12:30</time><small>BAREFOOT LUNCH</small><h3>碧い海、白い砂、美食の時間。</h3><p>陽光に輝く砂浜と透き通る海。波の音を聞きながら、海辺で味わう贅沢なランチ。</p></div>
+          <img loading="lazy" decoding="async" src="img/stay/03.webp" srcset="img/stay/03-sm.webp 720w, img/stay/03.webp 1122w" sizes="(max-width:930px) 90vw, 35vw" alt="白砂の上のランチテーブル">
+        </article>
+        <article id="afternoon" data-at=".51">
+          <div><time>16:00</time><small>OCEAN SANCTUARY</small><h3>心まで、海にほどける。</h3><p>穏やかな光と海の気配に包まれるプライベートスパ。心と身体を解きほぐす、静かなひととき。</p></div>
+          <img loading="lazy" decoding="async" src="img/stay/04.webp" srcset="img/stay/04-sm.webp 720w, img/stay/04.webp 1122w" sizes="(max-width:930px) 90vw, 35vw" alt="湾を見下ろす施術室">
+        </article>
+      </section>
+      <section aria-label="Sunset">
+        <article id="sunset" data-at=".70">
+          <div><time>18:30</time><small>THE GOLDEN VOYAGE</small><h3>黄金色の水平線へ。</h3><p>沈みゆく太陽が海を黄金色に染める頃。プライベートヨットで巡る、息をのむほど美しい夕景。</p></div>
+          <img loading="lazy" decoding="async" src="img/stay/05.webp" srcset="img/stay/05-sm.webp 720w, img/stay/05.webp 1122w" sizes="(max-width:930px) 90vw, 35vw" alt="夕陽の海を進むヨット">
+        </article>
+      </section>
+      <section aria-label="Night">
+        <article id="evening" data-at=".84">
+          <div><time>20:30</time><small>DINING UNDER THE STARS</small><h3>星と夜景に祝福される晩餐。</h3><p>キャンドルの灯りと、宝石のように煌めくドバイの夜景。海上で味わう美食が、特別な夜を彩ります。</p></div>
+          <img loading="lazy" decoding="async" src="img/stay/06.webp" srcset="img/stay/06-sm.webp 720w, img/stay/06.webp 1122w" sizes="(max-width:930px) 90vw, 35vw" alt="夜景を望む船上の晩餐">
+        </article>
+        <article id="night" data-at="1">
+          <div><time>23:00</time><small>THE OCEAN OF STARS</small><h3>星が降り、海が輝く夜。</h3><p>月明かりに照らされた砂浜へ、サファイア色の波が寄せては返す。夢のような静けさに包まれて。</p></div>
+          <img loading="lazy" decoding="async" src="img/stay/07.webp" srcset="img/stay/07-sm.webp 720w, img/stay/07.webp 1122w" sizes="(max-width:930px) 90vw, 35vw" alt="星空の下で青く光る波">
+        </article>
+      </section>
+      <div class="hours" role="navigation" aria-label="Time of day">
+        <a href="#morning">06:15</a><a href="#terrace-breakfast">08:30</a><a href="#daytime">12:30</a><a href="#afternoon">16:00</a><a href="#sunset">18:30</a><a href="#evening">20:30</a><a href="#night">23:00</a>
+      </div>
+    </section>
+  </div>
+  <section class="stay" id="stay">
+    <div class="room-photo"><img loading="lazy" decoding="async" src="img/stay/10.webp" srcset="img/stay/10-sm.webp 720w, img/stay/10.webp 1122w" sizes="(max-width:930px) 90vw, 45vw" alt="夕暮れのドバイの海を望む、ガラス張りのプールとテラス"><img loading="lazy" decoding="async" src="img/stay/09.webp" srcset="img/stay/09-sm.webp 720w, img/stay/09.webp 1122w" sizes="(max-width:930px) 90vw, 45vw" alt="シャンデリアと曲線階段のある海に面した吹き抜けの客室"></div>
+    <div class="room-copy">
+      <p class="eyebrow">YOUR PRIVATE SANCTUARY</p>
+      <h2>海を眺める、<wbr>その先の贅沢。</h2>
+      <fieldset class="rooms"><legend>スイートを選択</legend>
+        <label><input type="radio" name="room" value="Ocean Suite" checked>OCEAN SUITE</label>
+        <label><input type="radio" name="room" value="Terrace Suite">TERRACE SUITE</label>
+      </fieldset>
+      <div aria-live="polite" class="room-note">
+        <p><strong>海と空を、ひとり占め。</strong>開放的なテラスと宝石のように輝くプライベートプール。移りゆく空の色を眺めながら過ごす、あなただけの時間。</p>
+        <p hidden><strong>天空に浮かぶ、優雅な住まい。</strong>吹き抜けの空間と美しい曲線階段。大きな窓の向こうに広がるドバイの海を、心ゆくまで独占する贅沢。</p>
+      </div>
+      <a class="action" href="#reservation" id="choose">PLAN</a>
+    </div>
+  </section>
+  <section id="experiences">
+    <p class="eyebrow">OPTIONS</p>
+    <h2>心のままに、<wbr>贅沢を選ぶ。</h2>
+    <div class="activities">
+      <figure>
+        <div><img loading="lazy" decoding="async" src="img/stay/11.webp" srcset="img/stay/11-sm.webp 720w, img/stay/11.webp 1374w" sizes="(max-width: 767px) 92vw, (max-width: 930px) 29vw, 30vw" alt="夕暮れの海辺のレストラン"></div>
+        <figcaption><small>DINING</small><h3>海辺の美食</h3><p>海風と煌めく夜景に包まれながら、洗練された一皿を。</p>
+          <label><input type="checkbox" value="Dining" aria-label="ダイニングを滞在に追加"><span class="option-add" aria-hidden="true">＋ 滞在に追加</span><span class="option-selected" aria-hidden="true">✓ 選択済み<span class="option-remove">解除</span></span></label>
+        </figcaption>
+      </figure>
+      <figure>
+        <div><img loading="lazy" decoding="async" src="img/stay/12.webp" srcset="img/stay/12-sm.webp 720w, img/stay/12.webp 1374w" sizes="(max-width: 767px) 92vw, (max-width: 930px) 29vw, 30vw" alt="海の見えるスパでのマッサージ"></div>
+        <figcaption><small>WELLNESS</small><h3>至福のスパ</h3><p>海の静けさに身を委ね、心と身体を解き放つ。</p>
+          <label><input type="checkbox" value="Wellness" aria-label="スパを滞在に追加"><span class="option-add" aria-hidden="true">＋ 滞在に追加</span><span class="option-selected" aria-hidden="true">✓ 選択済み<span class="option-remove">解除</span></span></label>
+        </figcaption>
+      </figure>
+      <figure>
+        <div><img loading="lazy" decoding="async" src="img/stay/13.webp" srcset="img/stay/13-sm.webp 720w, img/stay/13.webp 1374w" sizes="(max-width: 767px) 92vw, (max-width: 930px) 29vw, 30vw" alt="船尾のソファから望むドバイ"></div>
+        <figcaption><small>CRUISE</small><h3>海上の特等席</h3><p>プライベートヨットから眺める、いつもとは違うドバイ。</p>
+          <label><input type="checkbox" value="Cruise" aria-label="クルーズを滞在に追加"><span class="option-add" aria-hidden="true">＋ 滞在に追加</span><span class="option-selected" aria-hidden="true">✓ 選択済み<span class="option-remove">解除</span></span></label>
+        </figcaption>
+      </figure>
+    </div>
+    <a class="line" href="#reservation">PLAN</a>
+  </section>
+  <section id="reservation">
+    <div class="invitation">
+      <p class="eyebrow">YOUR PRIVATE PARADISE</p>
+      <h2>次の旅は、楽園へ。</h2>
+      <p>あなただけの特別な滞在を、AZURÉAで。</p>
+      <img loading="lazy" decoding="async" src="img/stay/08.webp" srcset="img/stay/08-sm.webp 720w, img/stay/08.webp 1672w" sizes="(max-width:930px) 90vw, 45vw" alt="海に面したキャンドルの灯るカバナ">
+      <a href="#request" class="plan">PLAN</a>
+      <button type="button" class="line" id="mode">お問い合わせ</button>
+    </div>
+    <form id="request" autocomplete="off" method="dialog">
+      <small>架空のリゾートの予約デモです。サンプル情報をお使いください。送信・決済は行いません。</small>
+      <noscript>Enable JavaScript to try the reservation demo.</noscript>
+      <div class="steps">
+        <span id="progress"></span>
+        <h3 tabindex="-1" id="step-title"></h3>
+        <fieldset id="dates">
+          <legend>宿泊条件</legend>
+          <label>チェックイン<input type="date" required id="arrival-date"></label>
+          <label>チェックアウト<input type="date" required id="departure-date"></label>
+          <label>人数<input type="number" min="1" step="1" required value="2" id="guests"></label>
+          <label>客室<select id="suite-choice"><option>Ocean Suite</option><option>Terrace Suite</option><option>相談して決める</option></select></label>
+        </fieldset>
+        <fieldset id="guest" hidden>
+          <legend>お客様情報</legend>
+          <label>お名前（サンプル）<input id="guest-name" maxlength="80" required pattern=".*\S.*" placeholder="Alex Example"></label>
+          <label>メール（サンプル）<input id="email" type="email" required placeholder="alex@example.com"></label>
+          <button type="button" id="sample" class="line">サンプルを入力</button>
+          <label>ご関心のある内容<select id="interest"><option>施設について</option><option>Suites</option><option>Dining</option><option>Wellness</option><option>Activities</option></select></label>
+          <label class="wide"><span id="message-title">Special requests (optional)</span><textarea rows="3" id="message" maxlength="500"></textarea></label>
+        </fieldset>
+        <fieldset id="extras">
+          <legend>オプション</legend>
+          <label><input type="checkbox" value="Dining">Dining</label>
+          <label><input type="checkbox" value="Wellness">Wellness</label>
+          <label><input type="checkbox" value="Cruise">Cruise</label>
+        </fieldset>
+        <dl id="summary" hidden></dl>
+        <p role="alert" id="error"></p>
+        <div class="controls">
+          <button type="button" id="prev" class="line" hidden>戻る</button>
+          <button type="submit" class="action" id="next">次へ</button>
+        </div>
+      </div>
+      <p id="done" role="status" hidden>デモが完了しました。実際の予約・お問い合わせは送信されていません。</p>
+      <button type="button" class="line" id="clear-request">入力を消去してやり直す</button>
+    </form>
+  </section>
+</main>
+<footer id="footer">
+  <div class="seascape"><img loading="lazy" decoding="async" src="img/stay/14.webp" srcset="img/stay/14-sm.webp 1100w, img/stay/14.webp 1914w" sizes="(max-width:930px) 90vw, 100vw" alt="月明かりの下に広がる海とドバイの灯り"><canvas aria-hidden="true"></canvas></div>
+  <div class="farewell"><h2>この美しい時間を、<wbr>いつまでも。</h2><small>UNTIL WE MEET AGAIN</small>
+    <div class="footer-brand"><a href="#suite">AZURÉA</a><small>DUBAI PRIVATE OCEAN RESORT</small></div>
+  </div>
+  <div class="signature">
+    <nav aria-label="フッター"><a href="#day">THE DAY</a><a href="#stay">SUITES</a><a href="#experiences">OPTIONS</a><a href="#reservation">PLAN</a></nav>
+    <small>A Fictional Luxury Resort Concept<br>Designed &amp; Developed by Aya Web Creator</small>
+  </div>
+</footer>
+</body>
+</html>
